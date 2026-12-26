@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate | Destinations</title>
+    <link rel="stylesheet" href="css/expenses.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <script src="js/api.js"></script>
+    <script src="js/destinations.js" defer></script>
+</head>
+<body class="bg-expenses">
+    <header class="navbar">
+        <a class="logo" href="index.html">TripMate<span>.</span></a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="trips.html">My Trips</a>
+            <a href="profile.html">Profile</a>
+            <a href="planner.html">Plan Tour</a>
+            <a href="map.html">Map</a>
+            <a href="bookings.html">Bookings</a>
+            <a href="accommodation.html">Stays</a>
+            <a href="destinations.html">Destinations</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <section class="page-heading">
+            <p class="small-heading">TRAVEL SMARTER</p>
+            <h1>Destinations and Places</h1>
+            <p>Add the cities you will visit and the places inside them.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Add a Destination</h2>
+            <form id="destinationForm" class="simple-form">
+                <label for="destName">Destination name</label>
+                <input type="text" id="destName" required placeholder="Example: Hunza Valley">
+
+                <label for="destLocation">Location</label>
+                <input type="text" id="destLocation" placeholder="Example: Gilgit-Baltistan">
+
+                <label for="destStart">Start date</label>
+                <input type="date" id="destStart">
+
+                <label for="destEnd">End date</label>
+                <input type="date" id="destEnd">
+
+                <label for="destBudget">Estimated budget (PKR)</label>
+                <input type="number" id="destBudget" min="0" placeholder="Enter budget">
+
+                <button class="button" type="submit">Add Destination</button>
+                <p id="destMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Destinations</h2>
+            <div id="destList" class="trip-list"></div>
+        </section>
+
+        <section class="panel">
+            <h2>Add a Place</h2>
+            <form id="placeForm" class="simple-form">
+                <label for="placeDestination">Destination</label>
+                <select id="placeDestination" required></select>
+
+                <label for="placeName">Place name</label>
+                <input type="text" id="placeName" required placeholder="Example: Baltit Fort">
+
+                <label for="placeType">Type</label>
+                <input type="text" id="placeType" placeholder="Example: Museum, Park, Restaurant">
+
+                <button class="button" type="submit">Add Place</button>
+                <p id="placeMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Places</h2>
+            <div id="placeList" class="trip-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TripMate</p>
+    </footer>
+</body>
+</html>

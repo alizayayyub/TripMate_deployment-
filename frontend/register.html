@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate | Sign Up</title>
+    <link rel="stylesheet" href="css/register.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <script src="js/api.js"></script>
+    <script src="js/auth.js" defer></script>
+</head>
+<body class="bg-register">
+    <header class="navbar">
+        <a class="logo" href="index.html">TripMate<span>.</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html" class="nav-button">Log In</a>
+            <a href="planner.html">Plan Tour</a>
+            <a href="map.html">Map</a>
+            <a href="bookings.html">Bookings</a>
+            <a href="accommodation.html">Stays</a>
+            <a href="destinations.html">Destinations</a>
+        </nav>
+    </header>
+
+    <main class="form-page">
+        <form class="form-card" id="registerForm">
+            <p class="small-heading">LET'S GET STARTED</p>
+            <h1>Create Account</h1>
+            <p class="form-intro">Join TripMate and start planning your next trip.</p>
+
+            <label for="name">Full name</label>
+            <input type="text" id="name" required placeholder="Your name">
+
+            <label for="email">Email address</label>
+            <input type="email" id="email" required placeholder="you@example.com">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" required minlength="6" placeholder="At least 6 characters">
+
+            <button class="button full-button" type="submit">Create Account</button>
+            <p id="formMessage" class="message"></p>
+
+            <p class="form-bottom">Already have an account? <a href="login.html">Log in</a></p>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TripMate</p>
+    </footer>
+</body>
+</html>

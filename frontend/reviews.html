@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate | Reviews</title>
+    <link rel="stylesheet" href="css/reviews.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <script src="js/api.js"></script>
+    <script src="js/reviews.js" defer></script>
+</head>
+<body class="bg-reviews">
+    <header class="navbar">
+        <a class="logo" href="index.html">TripMate<span>.</span></a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="trips.html">My Trips</a>
+            <a href="profile.html">Profile</a>
+            <a href="planner.html">Plan Tour</a>
+            <a href="map.html">Map</a>
+            <a href="bookings.html">Bookings</a>
+            <a href="accommodation.html">Stays</a>
+            <a href="destinations.html">Destinations</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <section class="page-heading">
+            <p class="small-heading">SHARE YOUR EXPERIENCE</p>
+            <h1>Travel Reviews</h1>
+            <p>Write a review about a place you have visited.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Write a Review</h2>
+
+            <form id="reviewForm" class="simple-form">
+                <label for="reviewPlace">Place name</label>
+                <input type="text" id="reviewPlace" required placeholder="Name of the place">
+
+                <label for="reviewRating">Rating</label>
+                <select id="reviewRating" required>
+                    <option value="">Choose a rating</option>
+                    <option value="5">5 - Excellent</option>
+                    <option value="4">4 - Very good</option>
+                    <option value="3">3 - Good</option>
+                    <option value="2">2 - Fair</option>
+                    <option value="1">1 - Poor</option>
+                </select>
+
+                <label for="reviewText">Your review</label>
+                <textarea id="reviewText" rows="4" required placeholder="Share your experience"></textarea>
+
+                <button class="button" type="submit">Post Review</button>
+                <p id="reviewMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Recent Reviews</h2>
+            <div id="reviewList" class="trip-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TripMate</p>
+    </footer>
+</body>
+</html>

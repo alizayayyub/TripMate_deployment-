@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate | Companions</title>
+    <link rel="stylesheet" href="css/companions.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <script src="js/api.js"></script>
+    <script src="js/companions.js" defer></script>
+</head>
+<body class="bg-companions">
+    <header class="navbar">
+        <a class="logo" href="index.html">TripMate<span>.</span></a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="trips.html">My Trips</a>
+            <a href="profile.html">Profile</a>
+            <a href="planner.html">Plan Tour</a>
+            <a href="map.html">Map</a>
+            <a href="bookings.html">Bookings</a>
+            <a href="accommodation.html">Stays</a>
+            <a href="destinations.html">Destinations</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <section class="page-heading">
+            <p class="small-heading">TRAVEL TOGETHER</p>
+            <h1>Travel Companions</h1>
+            <p>Keep the contact details of people travelling with you.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Add a Companion</h2>
+
+            <form id="companionForm" class="simple-form">
+                <label for="companionName">Name</label>
+                <input type="text" id="companionName" required placeholder="Companion's name">
+
+                <label for="companionEmail">Email</label>
+                <input type="email" id="companionEmail" placeholder="Email address">
+
+                <label for="companionPhone">Phone</label>
+                <input type="tel" id="companionPhone" placeholder="Phone number">
+
+                <button class="button" type="submit">Add Companion</button>
+                <p id="companionMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Your Companions</h2>
+            <div id="companionList" class="trip-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TripMate</p>
+    </footer>
+</body>
+</html>

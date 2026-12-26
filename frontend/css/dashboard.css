@@ -1,0 +1,200 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #203b35;
+    background-color: #f5f8f5;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #164e43;
+}
+
+.logo span {
+    color: #e9a23b;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 22px;
+}
+
+.navbar nav a {
+    color: #354d46;
+}
+
+.navbar nav a:hover {
+    color: #168a78;
+}
+
+.navbar nav .nav-button {
+    padding: 10px 18px;
+    color: white;
+    background-color: #168a78;
+    border-radius: 8px;
+}
+
+/* Dashboard content */
+.page-container {
+    width: 84%;
+    max-width: 1150px;
+    min-height: 75vh;
+    margin: auto;
+    padding: 55px 0;
+}
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+
+.page-heading p:last-child {
+    color: #71817b;
+}
+
+.small-heading {
+    color: #168a78;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Dashboard cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.info-card {
+    padding: 28px;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    color: #71817b;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #168a78;
+    font-weight: bold;
+}
+
+/* Recent trips panel */
+.panel {
+    margin-top: 35px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.panel-heading p {
+    color: #71817b;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    color: white;
+    background-color: #168a78;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.trip-list {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.trip-item {
+    padding: 18px;
+    background-color: #f7faf7;
+    border: 1px solid #e1ebe5;
+    border-radius: 10px;
+}
+
+.trip-item p {
+    color: #71817b;
+}
+
+.empty-message {
+    color: #71817b;
+}
+
+.footer {
+    padding: 22px;
+    text-align: center;
+    color: white;
+    background-color: #164e43;
+}
+
+@media (max-width: 750px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-container {
+        width: 90%;
+    }
+
+    .panel-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

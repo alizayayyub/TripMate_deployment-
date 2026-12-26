@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate | Accommodation</title>
+    <link rel="stylesheet" href="css/expenses.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <script src="js/api.js"></script>
+    <script src="js/accommodation.js" defer></script>
+</head>
+<body class="bg-expenses">
+    <header class="navbar">
+        <a class="logo" href="index.html">TripMate<span>.</span></a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="trips.html">My Trips</a>
+            <a href="profile.html">Profile</a>
+            <a href="planner.html">Plan Tour</a>
+            <a href="map.html">Map</a>
+            <a href="bookings.html">Bookings</a>
+            <a href="accommodation.html">Stays</a>
+            <a href="destinations.html">Destinations</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <section class="page-heading">
+            <p class="small-heading">TRAVEL SMARTER</p>
+            <h1>Where You Will Stay</h1>
+            <p>Add the hotels or guest houses for your trip.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Add Accommodation</h2>
+            <form id="accommodationForm" class="simple-form">
+                <label for="stayName">Place name</label>
+                <input type="text" id="stayName" required placeholder="Example: Serena Hotel">
+
+                <label for="stayCheckIn">Check-in date</label>
+                <input type="date" id="stayCheckIn">
+
+                <label for="stayCheckOut">Check-out date</label>
+                <input type="date" id="stayCheckOut">
+
+                <label for="stayCost">Cost per night (PKR)</label>
+                <input type="number" id="stayCost" min="0" placeholder="Enter cost">
+
+                <label for="stayReference">Booking reference</label>
+                <input type="text" id="stayReference" placeholder="Optional">
+
+                <button class="button" type="submit">Add Stay</button>
+                <p id="stayMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Your Stays</h2>
+            <div id="stayList" class="trip-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TripMate</p>
+    </footer>
+</body>
+</html>

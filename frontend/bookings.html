@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate | Bookings</title>
+    <link rel="stylesheet" href="css/expenses.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <script src="js/api.js"></script>
+    <script src="js/bookings.js" defer></script>
+</head>
+<body class="bg-expenses">
+    <header class="navbar">
+        <a class="logo" href="index.html">TripMate<span>.</span></a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="trips.html">My Trips</a>
+            <a href="profile.html">Profile</a>
+            <a href="planner.html">Plan Tour</a>
+            <a href="map.html">Map</a>
+            <a href="bookings.html">Bookings</a>
+            <a href="accommodation.html">Stays</a>
+            <a href="destinations.html">Destinations</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <section class="page-heading">
+            <p class="small-heading">TRAVEL SMARTER</p>
+            <h1>Your Bookings</h1>
+            <p>Keep track of flights, hotels, tickets and tours.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Add a Booking</h2>
+            <form id="bookingForm" class="simple-form">
+                <label for="bookingType">Type</label>
+                <select id="bookingType" required>
+                    <option value="flight">Flight</option>
+                    <option value="car">Car</option>
+                    <option value="hotel">Hotel</option>
+                    <option value="ticket">Ticket</option>
+                    <option value="reservation">Reservation</option>
+                    <option value="tour">Tour</option>
+                </select>
+
+                <label for="bookingTitle">Title</label>
+                <input type="text" id="bookingTitle" required placeholder="Example: Lahore to Gilgit">
+
+                <label for="bookingProvider">Provider</label>
+                <input type="text" id="bookingProvider" placeholder="Example: PIA">
+
+                <label for="bookingCost">Cost (PKR)</label>
+                <input type="number" id="bookingCost" min="0" placeholder="Enter cost">
+
+                <label for="bookingDate">Booking date</label>
+                <input type="date" id="bookingDate">
+
+                <label for="bookingReference">Reference code</label>
+                <input type="text" id="bookingReference" placeholder="Example: ABC123">
+
+                <button class="button" type="submit">Add Booking</button>
+                <p id="bookingMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Booking List</h2>
+            <div id="bookingList" class="trip-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TripMate</p>
+    </footer>
+</body>
+</html>

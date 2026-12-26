@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate | Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <script src="js/api.js"></script>
+    <script src="js/dashboard.js" defer></script>
+</head>
+<body class="bg-dashboard">
+    <header class="navbar">
+        <a class="logo" href="index.html">TripMate<span>.</span></a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="trips.html">My Trips</a>
+            <a href="profile.html">Profile</a>
+            <a href="index.html" class="nav-button">Log Out</a>
+            <a href="planner.html">Plan Tour</a>
+            <a href="map.html">Map</a>
+            <a href="bookings.html">Bookings</a>
+            <a href="accommodation.html">Stays</a>
+            <a href="destinations.html">Destinations</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <section class="page-heading">
+            <p class="small-heading">YOUR TRAVEL SPACE</p>
+            <h1>Welcome to TripMate!</h1>
+            <p>Everything you need for your upcoming adventures.</p>
+        </section>
+
+        <section class="card-grid">
+            <div class="info-card">
+                <div class="card-icon">🧳</div>
+                <h3>My Trips</h3>
+                <p>View and manage your planned journeys.</p>
+                <a class="text-link" href="trips.html">View Trips →</a>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">📍</div>
+                <h3>Destinations</h3>
+                <p>Explore places and attractions for your trips.</p>
+                <a class="text-link" href="trips.html">Explore Trips →</a>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">💳</div>
+                <h3>Expenses</h3>
+                <p>Keep track of the money you spend while travelling.</p>
+                <a class="text-link" href="expenses.html">Manage Expenses →</a>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Your Recent Trips</h2>
+                    <p>Your saved trips will appear here.</p>
+                </div>
+                <a class="button" href="trips.html">Manage Trips</a>
+            </div>
+            <div id="dashboardTrips" class="trip-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TripMate</p>
+    </footer>
+</body>
+</html>

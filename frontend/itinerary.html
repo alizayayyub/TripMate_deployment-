@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate | Itinerary</title>
+    <link rel="stylesheet" href="css/itinerary.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <script src="js/api.js"></script>
+    <script src="js/itinerary.js" defer></script>
+</head>
+<body class="bg-itinerary">
+    <header class="navbar">
+        <a class="logo" href="index.html">TripMate<span>.</span></a>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="trips.html">My Trips</a>
+            <a href="profile.html">Profile</a>
+            <a href="planner.html">Plan Tour</a>
+            <a href="map.html">Map</a>
+            <a href="bookings.html">Bookings</a>
+            <a href="accommodation.html">Stays</a>
+            <a href="destinations.html">Destinations</a>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <section class="page-heading">
+            <p class="small-heading">MAKE EVERY DAY COUNT</p>
+            <h1>Trip Itinerary</h1>
+            <p>Add activities and organize your trip day by day.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Add an Activity</h2>
+
+            <form id="itineraryForm" class="simple-form">
+                <label for="activityName">Activity or place</label>
+                <input type="text" id="activityName" required placeholder="Example: Visit a lake">
+
+                <div class="form-row">
+                    <div>
+                        <label for="activityDate">Date</label>
+                        <input type="date" id="activityDate" required>
+                    </div>
+                    <div>
+                        <label for="activityTime">Time</label>
+                        <input type="time" id="activityTime" required>
+                    </div>
+                </div>
+
+                <label for="activityNotes">Notes</label>
+                <textarea id="activityNotes" rows="3" placeholder="Add a short note"></textarea>
+
+                <button class="button" type="submit">Add to Itinerary</button>
+                <p id="itineraryMessage" class="message"></p>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Your Planned Activities</h2>
+            <div id="itineraryList" class="trip-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TripMate</p>
+    </footer>
+</body>
+</html>

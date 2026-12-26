@@ -1,0 +1,121 @@
+/* ==========================================================
+   TripMate - page background photos (Gilgit-Baltistan)
+   Photos live in the /images folder. To change a page's photo,
+   put a new image there and edit its file name below.
+   ========================================================== */
+
+:root {
+    --veil: linear-gradient(rgba(8, 38, 33, 0.20), rgba(8, 38, 33, 0.38));
+}
+
+body[class*="bg-"] {
+    background-color: #12352f;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Home banner - Hunza Valley */
+.hero {
+    background-image: linear-gradient(rgba(12, 48, 42, 0.40), rgba(12, 48, 42, 0.50)),
+        url("../images/hunza-valley-hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Home page - Passu Cones, Gojal */
+body.bg-home {
+    background-image: var(--veil),
+        url("../images/gojal-passu-cones.jpg");
+}
+
+/* Login - Attabad Lake */
+body.bg-login {
+    background-image: var(--veil),
+        url("../images/attabad-lake.jpg");
+}
+
+/* Register - Rush Lake */
+body.bg-register {
+    background-image: var(--veil),
+        url("../images/rush-lake.jpg");
+}
+
+/* Dashboard - Rakaposhi */
+body.bg-dashboard {
+    background-image: var(--veil),
+        url("../images/rakaposhi.jpg");
+}
+
+/* Trips - Deosai Plains */
+body.bg-trips {
+    background-image: var(--veil),
+        url("../images/deosai-plains.jpg");
+}
+
+/* Itinerary - Karakoram Highway */
+body.bg-itinerary {
+    background-image: var(--veil),
+        url("../images/karakoram-highway.jpg");
+}
+
+/* Expenses - Satpara Lake, Skardu */
+body.bg-expenses {
+    background-image: var(--veil),
+        url("../images/satpara-lake.jpg");
+}
+
+/* Companions - Laila Peak */
+body.bg-companions {
+    background-image: var(--veil),
+        url("../images/laila-peak.jpg");
+}
+
+/* Reviews - Hunza in autumn */
+body.bg-reviews {
+    background-image: var(--veil),
+        url("../images/hunza-autumn.jpg");
+}
+
+/* Profile - Naltar Valley */
+body.bg-profile {
+    background-image: var(--veil),
+        url("../images/naltar-valley.jpg");
+}
+
+/* ---------- keep content readable on top of the photos ---------- */
+
+/* page title boxes become frosted glass */
+.page-heading {
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    background-color: rgba(255, 255, 255, 0.90);
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+}
+
+/* white panels / cards get a soft shadow so they lift off the photo */
+.panel,
+.form-card {
+    box-shadow: 0 10px 34px rgba(0, 0, 0, 0.25);
+}
+
+/* home page: headline text on the photo */
+body.bg-home .section > .small-heading {
+    color: #f5c36b;
+}
+
+body.bg-home .section > h2 {
+    color: white;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* iOS and many phones ignore "fixed" backgrounds, so scroll normally there */
+@media (max-width: 900px) {
+    body[class*="bg-"] {
+        background-attachment: scroll;
+    }
+}

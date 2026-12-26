@@ -1,0 +1,158 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #203b35;
+    background-color: #f5f8f5;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #164e43;
+}
+
+.logo span {
+    color: #e9a23b;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: #354d46;
+}
+
+/* Profile page heading */
+.page-container {
+    width: 84%;
+    max-width: 1100px;
+    min-height: 75vh;
+    margin: auto;
+    padding: 50px 0;
+}
+
+.page-heading {
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    background-color: #e6f1ed;
+    border-radius: 14px;
+}
+
+.page-heading h1 {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.page-heading p:last-child {
+    color: #71817b;
+}
+
+.small-heading {
+    color: #168a78;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Profile form */
+.panel {
+    padding: 35px;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.panel h2 {
+    margin-bottom: 25px;
+}
+
+.simple-form {
+    max-width: 650px;
+}
+
+label {
+    display: block;
+    margin-top: 17px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d4e0d9;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #168a78;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.button {
+    margin-top: 25px;
+    padding: 13px 25px;
+    color: white;
+    background-color: #168a78;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #10695c;
+}
+
+.message {
+    margin-top: 15px;
+    color: #168a78;
+}
+
+.footer {
+    padding: 22px;
+    text-align: center;
+    color: white;
+    background-color: #164e43;
+}
+
+@media (max-width: 750px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .page-container {
+        width: 90%;
+    }
+
+    .panel {
+        padding: 22px;
+    }
+}
