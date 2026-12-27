@@ -45,6 +45,10 @@ function makeToken(user) {
   return jwt.sign({ id: user.id, email: user.email }, process.env.JWT_SECRET, { expiresIn: '7d' });
 }
 
+// ---------- Website ----------
+// Set in the single-image build, where this server also serves the frontend.
+if (process.env.FRONTEND_DIR) app.use(express.static(process.env.FRONTEND_DIR));
+
 // ---------- Home ----------
 app.get('/', (req, res) => res.json({ message: 'TripMate API is running' }));
 
