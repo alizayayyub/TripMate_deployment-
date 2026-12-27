@@ -4,8 +4,12 @@ server {
     root /usr/share/nginx/html;
     index index.html;
 
+    # Look the API up again every 10s: its private IP changes when it redeploys.
+    resolver ${NGINX_LOCAL_RESOLVERS} valid=10s;
+
     location /api/ {
-        proxy_pass http://backend:5000;
+        set $backend ${BACKEND_URL};
+        proxy_pass $backend;
         proxy_http_version 1.1;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
